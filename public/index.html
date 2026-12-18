@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seleksi Pegawai Negara Pororo</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:#101018}
+#root{position:absolute;left:50%;top:50%;width:1080px;height:1920px;transform-origin:center;overflow:hidden;background:#cfe8ff;font-family:system-ui,'Segoe UI',Roboto,sans-serif;font-weight:800}
+#c{position:absolute;inset:0;width:1080px;height:1920px}
+#labels,#hud{position:absolute;inset:0;pointer-events:none}
+.tag{position:absolute;left:0;top:0;white-space:nowrap;font-size:26px;color:#fff;background:#1b1a20cc;padding:4px 14px;border-radius:14px}
+.bubble{position:absolute;left:0;top:0;max-width:520px;font-size:34px;line-height:1.2;color:#1b1a20;background:#fff;padding:16px 22px;border-radius:24px;box-shadow:0 6px 0 #0003;display:none}
+#title{position:absolute;left:60px;right:60px;top:70px;text-align:center;color:#fff;background:#1d3d8f;border:6px solid #ffc928;border-radius:28px;padding:16px;font-size:54px;line-height:1.05}
+#title small{display:block;font-size:30px;color:#ffc928;margin-top:6px}
+#ticker{position:absolute;left:120px;right:120px;top:260px;text-align:center;color:#1b1a20;background:#ffc928;border-radius:20px;padding:10px;font-size:34px}
+#score{position:absolute;left:120px;right:120px;top:335px;display:flex;gap:16px;font-size:32px;color:#fff}
+#score div{flex:1;text-align:center;padding:8px;border-radius:16px}
+#ok{background:#1f9d62}#no{background:#d93c3c}
+#verdict{position:absolute;left:0;right:0;top:760px;text-align:center;font-size:170px;color:#fff;-webkit-text-stroke:10px #1b1a20;paint-order:stroke fill;display:none;transform:rotate(-6deg)}
+#toast{position:absolute;left:90px;right:90px;bottom:150px;text-align:center;font-size:48px;color:#fff;background:#8e2fd6;border-radius:28px;padding:22px;display:none}
+#live{position:absolute;left:60px;top:300px;background:#fe2c55;color:#fff;font-size:28px;padding:6px 18px;border-radius:12px;display:none}
+</style>
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/addons/"}}</script>
+</head><body>
+<div id="root">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="labels"></div>
+  <div id="hud">
+    <div id="title">SELEKSI PEGAWAI<small>NEGARA PORORO</small></div>
+    <div id="ticker">Komen formasi incaranmu!</div>
+    <div id="score"><div id="ok">Lulus 0</div><div id="no">Ditolak 0</div></div>
+    <div id="live">LIVE</div>
+    <div id="verdict"></div>
+    <div id="toast"></div>
+  </div>
+</div>
+<script type="module" src="/main.js"></script>
+</body></html>

@@ -1,0 +1,14 @@
+{
+  "name": "game-live-tiktok",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game 3D LIVE TikTok: karakter blocky menjawab komen dan bereaksi ke gift.",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "0.169.0",
+    "tiktok-live-connector": "^1.2.3",
+    "ws": "^8.18.0"
+  }
+}
