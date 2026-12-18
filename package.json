@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "description": "Game 3D LIVE TikTok: karakter blocky menjawab komen dan bereaksi ke gift.",
-  "scripts": { "start": "node server.js" },
+  "scripts": { "start": "node server.js",
+    "android:assets": "node scripts/sync-android-assets.mjs" },
   "dependencies": {
     "express": "^4.21.2",
     "three": "0.169.0",

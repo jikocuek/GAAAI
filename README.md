@@ -26,3 +26,12 @@ Di TikTok LIVE Studio, tambahkan sumber **Window/Browser capture** yang menangka
 ## Catatan
 - Koneksi ke LIVE memakai library tidak resmi `tiktok-live-connector`; perilakunya bisa berubah kapan saja mengikuti TikTok.
 - Proyek ini tidak berafiliasi dengan Roblox Corporation maupun TikTok. Karakter hanya meniru gaya blok, bukan aset Roblox.
+
+## Android (APK lewat GitHub Actions)
+Folder `android/` berisi app Android (WebView) yang membawa game ini secara offline.
+1. Push repo ke GitHub (branch `main`).
+2. Buka tab **Actions** > workflow **Build APK** (jalan otomatis saat push, atau klik *Run workflow*).
+3. Unduh artifact `game-live-tiktok-apk` > `app-debug.apk`, lalu pasang di HP.
+
+Saat app dibuka, isi alamat server (`ws://IP-LAPTOP:3000`, laptop menjalankan `TIKTOK_USERNAME=akunmu npm start` di Wi-Fi yang sama), atau pilih **Demo** tanpa server.
+Tombol kembali di HP membuka lagi dialog ini. Build lokal: `npm install && npm run android:assets && gradle -p android assembleDebug`.

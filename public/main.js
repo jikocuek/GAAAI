@@ -136,7 +136,8 @@ function startDemo() {
 }
 if (new URLSearchParams(location.search).has('demo')) startDemo();
 else {
-  const ws = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}`);
+  const wsUrl = new URLSearchParams(location.search).get('ws') || `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}`;
+  const ws = new WebSocket(wsUrl);
   ws.onopen = () => { $('live').style.display = 'block'; };
   ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.type === 'demo') startDemo(); else handle(m); };
   ws.onerror = startDemo;
